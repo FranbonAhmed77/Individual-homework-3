@@ -21,7 +21,8 @@ The audit uses the Lecture 02 replacement model:
 The audited model is the **gradient-boosted tree** from the Lecture 02 pipeline.
 
 ## Files in this repository
-- `Lecture_01_03__( Complete).ipynb` — notebook containing the Homework 3 analysis
+- Individual_homework_01_03__( Complete).ipynb` — notebook containing the Homework 01-03 analysis
+- Individual_homework_03 — notebook containing the Homework 03 analysis
 - `README.md` — project overview and reproduction instructions
 
 ## Workflow covered in the notebook
